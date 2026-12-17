@@ -1,0 +1,11 @@
+work/
+/outputs/
+.ruff_cache/
+.pytest_cache/
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+~$*
+*.zip
