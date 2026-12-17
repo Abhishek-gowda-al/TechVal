@@ -1,0 +1,44 @@
+Source,Metric,FY22,FY23,FY24,FY25,FY26,Sep26 TTM or spot
+inc,Revenue,5710.7,8350.6,9821.6,11938.7,14748.4,16801.3
+inc,Cost of Revenue,4275.6,6032.4,7135.8,8650.5,10178.5,11350.4
+inc,Gross Profit,1435.1,2318.2,2685.8,3288.2,4569.9,5450.9
+inc,Operating Expenses,628.1,1071.0,1391.7,1683.1,2177.0,2959.6
+inc,Operating Income,807.0,1247.2,1294.1,1605.1,2392.9,2491.3
+inc,Interest Expense,-11.835,-47.34,-46.727,-67.129,-72.682,-104.4
+inc,Pretax Income,924.3,1240.9,1447.6,1822.3,2411.2,2315.8
+inc,Income Tax Expense,233.9,319.8,354.1,422.1,546.1,512.5
+inc,Net Income,690.4,921.1,1093.5,1400.2,1865.1,1803.3
+inc,EPS (Diluted),45.17,60.26,71.07,90.24,118.87,114.31
+bs,Cash & Equivalents,297.8,467.0,662.5,674.4,1074.9,1631.2
+bs,Cash & Short-Term Investments,1284.4,969.3,1058.7,1116.7,2027.9,2281.8
+bs,Accounts Receivable,1261.5,1992.4,2328.2,2773.7,3533.6,3751.2
+bs,Total Current Assets,2838.9,3446.6,4156.9,5026.0,7097.3,7696.1
+bs,Property Plant & Equipment,534.7,722.0,694.6,819.1,954.8,1051.9
+bs,Long-Term Investments,397.8,451.6,580.4,679.3,739.3,731.2
+bs,Goodwill,279.0,718.4,1091.3,1233.8,1359.7,1394.7
+bs,Other Intangible Assets,827.0,917.1,469.1,565.5,579.1,1532.7
+bs,Total Assets,5419.1,6673.1,7417.6,8736.6,11376.5,13030.5
+bs,Accounts Payable,429.9,568.9,813.9,888.6,1134.2,1384.5
+bs,Total Current Liabilities,1426.0,2012.9,2217.9,2132.8,2924.3,3802.6
+bs,Total Liabilities,2050.9,2708.0,2459.9,2417.5,3538.7,4441.1
+bs,Common Stock,76.425,76.425,77.025,77.925,78.875,78.875
+bs,Retained Earnings,3093.1,3743.2,4518.9,5656.4,7352.1,7898.6
+bs,Shareholders' Equity,3368.2,3965.1,4957.7,6319.1,7837.9,8589.4
+bs,Total Debt,578.2,657.6,451.1,310.9,477.4,575.2
+cf,Depreciation & Amortization,158.9,260.8,285.0,279.8,376.4,412.9
+cf,Other Amortization,7.076,11.059,24.414,27.097,26.541,78.165
+cf,Stock-Based Compensation,95.023,135.7,109.2,309.5,157.8,116.9
+cf,Operating Cash Flow,845.0,955.8,1302.1,1156.9,1767.1,1736.9
+cf,Capital Expenditures,-385.4,-433.3,-358.0,-236.7,-208.6,-352.0
+cf,Cash Acquisitions,-615.4,-431.1,-207.4,-48.964,-106.5,-91.686
+cf,Investing Cash Flow,-977.3,-421.3,-562.1,-434.4,-609.9,-195.3
+cf,Common Dividends Paid,-198.7,-298.1,-408.4,-460.0,-579.0,-625.9
+cf,Financing Cash Flow,182.3,-403.9,-581.9,-628.2,-748.2,-897.0
+cf,Foreign Exchange Rate Adjustments,-0.17,1.054,2.384,-1.176,-8.542,-14.278
+cf,Net Cash Flow,55.869,169.2,195.5,11.891,400.5,630.4
+cf,Free Cash Flow,459.6,522.5,944.1,920.2,1558.5,1384.9
+cf,Change in Working Capital,-40.708,-437.7,-134.2,-623.3,-578.8,-645.3
+is,Banking Financial Services and Insurance,1806.4,2723.1,3138.6,3771.0,5093.3,5752.2
+is,Healthcare & Life Sciences,1184.3,1616.1,2088.0,3255.1,3772.2,4215.8
+is,Software Hi-Tech and Emerging Industries,2720.1,4011.3,4595.0,4912.6,5883.0,6833.3
+cf,Miscellaneous cash flow adjustments,6.107,37.652,34.983,-81.216,0,0
